@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "queryradar"
+version = "0.4.0"
+description = "Semantic drift monitor for query/conversation streams — clustering, statistically-rigorous drift detection, LLM quality judging, and an interactive dashboard."
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "scikit-learn"]
+
+[project.optional-dependencies]
+llm  = ["openai>=1.0"]
+data = ["pandas"]
+
+[tool.setuptools.packages.find]
+include = ["queryradar*"]
